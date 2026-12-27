@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miu Beauty | Mỹ phẩm chính hãng Shopee Mall: serum, kem chống nắng, son makeup</title>
+<meta name="description" content="Miu Beauty chọn lọc 30 món mỹ phẩm chính hãng Shopee Mall bán chạy: serum dưỡng sáng, kem dưỡng ẩm, sữa rửa mặt, kem chống nắng, son và cushion makeup Tết, chăm sóc tóc và body. Giá thật, mua ngay trên Shopee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Dancing+Script:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:#fdecef;color:#2b1a1e}
+a{text-decoration:none;color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1100px;margin:auto}
+.logo{font-family:"Playfair Display",serif;font-size:26px;font-weight:800;color:#a4133c}
+.logo span{font-family:"Dancing Script",cursive;color:#d6336c}
+.hotline{font-weight:700;color:#a4133c;font-size:14px}
+.hero{max-width:1100px;margin:auto;padding:10px 20px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.kicker{display:inline-block;background:#fff;color:#c2185b;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;box-shadow:0 4px 14px rgba(194,24,91,.15)}
+h1{font-family:"Playfair Display",serif;font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px 0 10px}
+h1 em{font-family:"Dancing Script",cursive;font-style:normal;color:#d6336c;font-size:1.15em}
+.hero p{color:#6d4a55;line-height:1.6;max-width:480px}
+.cta{display:inline-block;margin-top:20px;background:linear-gradient(135deg,#d6336c,#a4133c);color:#fff;font-weight:700;padding:14px 28px;border-radius:999px;box-shadow:0 10px 24px rgba(164,19,60,.35)}
+.hero-img{position:relative}
+.hero-img .circle{border-radius:50%;overflow:hidden;aspect-ratio:1;border:10px solid #fff;box-shadow:0 24px 50px rgba(164,19,60,.25)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.petal{position:absolute;font-size:30px;opacity:.85}
+.trust{background:#fff;max-width:1100px;margin:0 auto 10px;border-radius:22px;padding:18px 10px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;box-shadow:0 10px 30px rgba(164,19,60,.10)}
+.trust b{display:block;color:#a4133c;font-size:14px}
+.trust span{font-size:12px;color:#8a6570}
+section{max-width:1100px;margin:auto;padding:28px 20px}
+h2{font-family:"Playfair Display",serif;font-size:clamp(28px,5vw,40px)}
+h2 em{font-family:"Dancing Script",cursive;font-style:normal;color:#d6336c}
+.sub{color:#6d4a55;margin:8px 0 18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.chip{flex:0 0 auto;border:1.5px solid #f3b8c9;background:#fff;color:#a4133c;font-weight:600;padding:9px 16px;border-radius:999px;cursor:pointer;font-family:inherit}
+.chip.on{background:#c2185b;color:#fff;border-color:#c2185b}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 26px rgba(164,19,60,.10);display:flex;flex-direction:column}
+.thumb{display:block;aspect-ratio:1;background:#fff5f7}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.soon-thumb{display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#fbd3de,#fdecef);color:#c2185b;font-family:"Dancing Script",cursive;font-size:30px}
+.body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mall{align-self:flex-start;background:#fdecef;color:#c2185b;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px}
+.mall.soft{background:#f6e8ec;color:#8a6570}
+.card h3{font-size:15px;line-height:1.4;min-height:42px}
+.meta{font-size:12px;color:#8a6570}
+.price{font-weight:800;color:#c2185b;font-size:16px}
+.old{color:#b58a95;font-weight:500;font-size:13px;text-decoration:line-through}
+.soft-p{color:#b58a95}
+.buy{margin-top:auto;text-align:center;background:linear-gradient(135deg,#d6336c,#a4133c);color:#fff;font-weight:700;padding:11px;border-radius:12px;font-size:14px}
+.buy.disabled{background:#ecd7dd;color:#a97c89}
+.about{background:#fff;border-radius:26px;padding:30px 24px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;box-shadow:0 10px 30px rgba(164,19,60,.10)}
+.about img{width:100%;border-radius:20px;aspect-ratio:4/3;object-fit:cover}
+.pillar{display:flex;gap:12px;margin-top:16px}
+.pillar b{color:#a4133c}
+.pillar p{color:#6d4a55;font-size:14px;line-height:1.55}
+footer{background:#6e1423;color:#fbd3de;margin-top:20px}
+.foot{max-width:1100px;margin:auto;padding:34px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.foot h4{color:#fff;margin-bottom:10px}
+.foot p,.foot a{font-size:14px;line-height:1.8;color:#f3c3d2}
+.copy{text-align:center;padding:14px;font-size:12px;color:#d99aab;border-top:1px solid rgba(255,255,255,.15)}
+@media(max-width:720px){
+ .hero{grid-template-columns:1fr;text-align:center}
+ .hero p{margin:auto}
+ .hero-img{max-width:320px;margin:auto;width:100%}
+ .trust{grid-template-columns:repeat(2,1fr);margin:0 14px 6px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:11px}
+ .card h3{font-size:13px;min-height:54px}
+ .price{font-size:14px}
+ .about{grid-template-columns:1fr}
+}
+</style></head><body>
+<header><div class="logo">Miu <span>Beauty</span></div>
+<a class="hotline" href="tel:0926529999">Hotline/Zalo: 092 652 9999</a></header>
+
+<div class="hero">
+ <div><span class="kicker">✿ Mỹ phẩm chính hãng · Shopee Mall</span>
+ <h1>Đánh thức<br>vẻ <em>rạng rỡ</em><br>tự nhiên</h1>
+ <p>Miu Beauty chọn lọc serum, kem dưỡng, chống nắng và son makeup từ các shop mạnh, bán chạy, nhiều đánh giá 5 sao — để chị em tự tin đón Tết.</p>
+ <a class="cta" href="#bosuutap">Xem bộ sưu tập →</a></div>
+ <div class="hero-img"><div class="circle"><img src="images/40910430397.webp" alt="Serum dưỡng da Miu Beauty"></div>
+ <span class="petal" style="top:6%;left:2%">🌸</span><span class="petal" style="bottom:8%;right:0">🌹</span></div>
+</div>
+
+<div class="trust">
+ <div><b>Chính hãng</b><span>Shopee Mall chọn lọc</span></div>
+ <div><b>Giá thật</b><span>Đúng giá trên Shopee</span></div>
+ <div><b>Bán chạy</b><span>Nhiều đánh giá 5 sao</span></div>
+ <div><b>Hỗ trợ chọn món</b><span>Hotline/Zalo 092 652 9999</span></div>
+</div>
+
+<section id="bosuutap">
+ <h2>Bộ sưu tập <em>bán chạy</em></h2>
+ <p class="sub">30 món chọn lọc theo 6 nhóm — món nào đã lên mẫu là bấm mua được ngay trên Shopee.</p>
+ <div class="chips"><button class="chip on" data-f="all">Tất cả</button><button class="chip" data-f="serum">Serum & dưỡng sáng</button><button class="chip" data-f="kem">Kem dưỡng & mặt nạ</button><button class="chip" data-f="sach">Làm sạch</button><button class="chip" data-f="nang">Chống nắng</button><button class="chip" data-f="son">Son & makeup Tết</button><button class="chip" data-f="toc">Tóc & body</button></div>
+ <div class="grid"><article class="card" data-g="serum">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F473985496%2F40910430397&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/40910430397.webp" alt="Serum dưỡng sáng DrCeutics Niacinamide 8% hỗ trợ mờ thâm 40g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Serum dưỡng sáng DrCeutics Niacinamide 8% hỗ trợ mờ thâm 40g</h3>
+      <p class="meta">★ 4,9 (4,5k đánh giá) · Đã bán 100k+</p>
+      <p class="price">180.000đ <span class="old">195.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F473985496%2F40910430397&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="serum">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F175753395%2F56859916098&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/56859916098.webp" alt="Serum bí đao Cocoon N7 dưỡng ẩm cho da dầu 30ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Serum bí đao Cocoon N7 dưỡng ẩm cho da dầu 30ml</h3>
+      <p class="meta">★ 4,9 (940 đánh giá) · Đã bán 40k+</p>
+      <p class="price">195.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F175753395%2F56859916098&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="serum">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F10402966829&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/10402966829.webp" alt="Serum cấp ẩm Torriden DIVE IN Hyaluronic Acid 50ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Serum cấp ẩm Torriden DIVE IN Hyaluronic Acid 50ml</h3>
+      <p class="meta">★ 4,9 (77,3k đánh giá) · Đã bán 500k+</p>
+      <p class="price">343.700đ <span class="old">484.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F10402966829&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="serum">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F537771727%2F24071335967&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/24071335967.webp" alt="Tinh chất VT Reedle Shot rau má hỗ trợ tái tạo da 50ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Tinh chất VT Reedle Shot rau má hỗ trợ tái tạo da 50ml</h3>
+      <p class="meta">★ 4,9 (42,3k đánh giá) · Đã bán 100k+</p>
+      <p class="price">500.300–962.720đ <span class="old">833.800–999.999đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F537771727%2F24071335967&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="serum">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1370697851%2F47752024172&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/47752024172.webp" alt="Serum Vitamin C Arencia Booster Shot dưỡng sáng da 30ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Serum Vitamin C Arencia Booster Shot dưỡng sáng da 30ml</h3>
+      <p class="meta">★ 4,9 (7,4k đánh giá) · Đã bán 50k+</p>
+      <p class="price">391.600đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1370697851%2F47752024172&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="kem">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F252404043%2F7946607639&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/7946607639.webp" alt="Mặt nạ mắt LANBENA dưỡng ẩm vùng mắt, hộp 60 miếng"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Mặt nạ mắt LANBENA dưỡng ẩm vùng mắt, hộp 60 miếng</h3>
+      <p class="meta">★ 4,9 (44,5k đánh giá) · Đã bán 700k+</p>
+      <p class="price">168.300đ <span class="old">398.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F252404043%2F7946607639&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="kem">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1419944621%2F26433379450&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/26433379450.webp" alt="Mặt nạ giấy KEYSHU dưỡng ẩm chăm sóc da, hộp 10 miếng"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Mặt nạ giấy KEYSHU dưỡng ẩm chăm sóc da, hộp 10 miếng</h3>
+      <p class="meta">★ 5,0 (2k đánh giá) · Đã bán 300k+</p>
+      <p class="price">119.000–318.000đ <span class="old">165.000–520.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1419944621%2F26433379450&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="kem">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F37251700%2F21473335559&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/21473335559.webp" alt="Kem dưỡng phục hồi La Roche-Posay Cicaplast B5+ 40ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem dưỡng phục hồi La Roche-Posay Cicaplast B5+ 40ml</h3>
+      <p class="meta">★ 4,9 (19,5k đánh giá) · Đã bán 500k+</p>
+      <p class="price">384.000đ <span class="old">445.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F37251700%2F21473335559&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="kem">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F240993416%2F5924640373&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/5924640373.webp" alt="Kem dưỡng ẩm Embryolisse Lait-Crème Concentré 75ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem dưỡng ẩm Embryolisse Lait-Crème Concentré 75ml</h3>
+      <p class="meta">★ 4,9 (4,9k đánh giá) · Đã bán 200k+</p>
+      <p class="price">585.000đ <span class="old">730.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F240993416%2F5924640373&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="kem">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F9153321813&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/9153321813.webp" alt="Kem dưỡng cấp ẩm Torriden DIVE IN Hyaluronic Acid 80ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem dưỡng cấp ẩm Torriden DIVE IN Hyaluronic Acid 80ml</h3>
+      <p class="meta">★ 4,9 (1,7k đánh giá) · Đã bán 10k+</p>
+      <p class="price">337.300đ <span class="old">462.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F9153321813&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="sach">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F812449960%2F21134563727&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/21134563727.webp" alt="Sữa rửa mặt CeraVe Foaming Cleanser cho da dầu 88ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa rửa mặt CeraVe Foaming Cleanser cho da dầu 88ml</h3>
+      <p class="meta">★ 4,9 (37,9k đánh giá) · Đã bán 1tr+</p>
+      <p class="price">155.000đ <span class="old">180.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F812449960%2F21134563727&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="sach">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F77365841%2F23257334329&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/23257334329.webp" alt="Sữa rửa mặt Sắc Ngọc Khang làm sạch, dưỡng sáng da 100g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa rửa mặt Sắc Ngọc Khang làm sạch, dưỡng sáng da 100g</h3>
+      <p class="meta">★ 4,9 (4,5k đánh giá) · Đã bán 100k+</p>
+      <p class="price">125.960đ <span class="old">159.900đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F77365841%2F23257334329&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="sach">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F495475076%2F29918042828&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/29918042828.webp" alt="Sữa rửa mặt đất sét FULLY cà chua xanh làm sạch lỗ chân lông 120ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa rửa mặt đất sét FULLY cà chua xanh làm sạch lỗ chân lông 120ml</h3>
+      <p class="meta">★ 4,9 (5,6k đánh giá) · Đã bán 30k+</p>
+      <p class="price">319.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F495475076%2F29918042828&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="sach">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F362394768%2F25273821334&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/25273821334.webp" alt="Sữa rửa mặt dưỡng ẩm Hada Labo Advanced Nourish 80g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa rửa mặt dưỡng ẩm Hada Labo Advanced Nourish 80g</h3>
+      <p class="meta">★ 4,9 (2,7k đánh giá) · Đã bán 10k+</p>
+      <p class="price">80.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F362394768%2F25273821334&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="sach">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F18529929215&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/18529929215.webp" alt="Sữa rửa mặt tạo bọt Torriden DIVE IN Hyaluronic Acid 150ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa rửa mặt tạo bọt Torriden DIVE IN Hyaluronic Acid 150ml</h3>
+      <p class="meta">★ 4,9 (8k đánh giá) · Đã bán 40k+</p>
+      <p class="price">240.900đ <span class="old">330.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F18529929215&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="nang">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F158660528%2F27551742889&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/27551742889.webp" alt="Kem chống nắng Biore UV Velvet mịn nhẹ cho da mặt 30ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem chống nắng Biore UV Velvet mịn nhẹ cho da mặt 30ml</h3>
+      <p class="meta">★ 4,9 (19k đánh giá) · Đã bán 700k+</p>
+      <p class="price">90.900đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F158660528%2F27551742889&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="nang">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F147275917%2F29128569071&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/29128569071.webp" alt="Kem chống nắng Make P:rem dưỡng ẩm cho da nhạy cảm 50ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem chống nắng Make P:rem dưỡng ẩm cho da nhạy cảm 50ml</h3>
+      <p class="meta">★ 4,9 (1,1k đánh giá) · Đã bán 300k+</p>
+      <p class="price">354.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F147275917%2F29128569071&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="nang">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F155343961%2F2731358357&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/2731358357.webp" alt="Kem chống nắng Innisfree Tone Up No Sebum nâng tông, kiềm dầu"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem chống nắng Innisfree Tone Up No Sebum nâng tông, kiềm dầu</h3>
+      <p class="meta">★ 4,9 (18,9k đánh giá) · Đã bán 100k+</p>
+      <p class="price">378.000–711.000đ <span class="old">450.000–900.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F155343961%2F2731358357&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="nang">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F25141584424&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/25141584424.webp" alt="Kem chống nắng nâng tông Torriden DIVE IN Tone Up 60ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem chống nắng nâng tông Torriden DIVE IN Tone Up 60ml</h3>
+      <p class="meta">★ 4,9 (8,6k đánh giá)</p>
+      <p class="price">381.500đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F436346871%2F25141584424&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="nang">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F138781248%2F2087139371&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/2087139371.webp" alt="Kem chống nắng Sunplay Super Block SPF50+ PA++++ 70g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem chống nắng Sunplay Super Block SPF50+ PA++++ 70g</h3>
+      <p class="meta">★ 4,9 (33,8k đánh giá) · Đã bán 100k+</p>
+      <p class="price">144.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F138781248%2F2087139371&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="son">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F590427230%2F14613920375&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/14613920375.webp" alt="Son tint bóng Rom&nd Juicy Lasting Tint căng mọng môi"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Son tint bóng Rom&nd Juicy Lasting Tint căng mọng môi</h3>
+      <p class="meta">★ 4,9 (127,8k đánh giá) · Đã bán 1tr+</p>
+      <p class="price">239.000–419.000đ <span class="old">344.000–532.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F590427230%2F14613920375&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="son">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1142452168%2F24021950718&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/24021950718.webp" alt="Son lì Mooekiss mịn môi, lâu trôi, lên màu chuẩn"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Son lì Mooekiss mịn môi, lâu trôi, lên màu chuẩn</h3>
+      <p class="meta">★ 4,9 (2,9k đánh giá) · Đã bán 100k+</p>
+      <p class="price">139.000–139.500đ <span class="old">259.000–279.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1142452168%2F24021950718&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="son">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F341989119%2F40063942350&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/40063942350.webp" alt="Phấn nước cushion JUDYDOLL Long Wearing che phủ, kiềm dầu 14g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Phấn nước cushion JUDYDOLL Long Wearing che phủ, kiềm dầu 14g</h3>
+      <p class="meta">★ 4,9 (1,5k đánh giá) · Đã bán 70k+</p>
+      <p class="price">229.500đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F341989119%2F40063942350&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="son">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F341989119%2F3269390370&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/3269390370.webp" alt="Phấn má hồng JUDYDOLL Blush Powder mịn lì, chuẩn màu 2g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Phấn má hồng JUDYDOLL Blush Powder mịn lì, chuẩn màu 2g</h3>
+      <p class="meta">★ 4,9 (43,2k đánh giá) · Đã bán 60k+</p>
+      <p class="price">120.900đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F341989119%2F3269390370&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="son">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1285248308%2F56602400310&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/56602400310.webp" alt="Phấn nước cushion TAG Velvet Cover/Dewy Skin SPF50+ PA+++ 15g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Phấn nước cushion TAG Velvet Cover/Dewy Skin SPF50+ PA+++ 15g</h3>
+      <p class="meta">★ 4,9 (1,3k đánh giá) · Đã bán 40k+</p>
+      <p class="price">259.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1285248308%2F56602400310&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="toc">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1345246829%2F29111618609&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/29111618609.webp" alt="Dầu gội Thorakao bồ kết chăm sóc tóc chắc khỏe"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Dầu gội Thorakao bồ kết chăm sóc tóc chắc khỏe</h3>
+      <p class="meta">★ 4,9 (3,5k đánh giá) · Đã bán 1tr+</p>
+      <p class="price">119.000–127.000đ <span class="old">125.000–136.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F1345246829%2F29111618609&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="toc">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F130860061%2F5178235717&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/5178235717.webp" alt="Dầu gội Palmolive dưỡng tóc suôn mượt 600ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Dầu gội Palmolive dưỡng tóc suôn mượt 600ml</h3>
+      <p class="meta">★ 4,9 (40,2k đánh giá) · Đã bán 400k+</p>
+      <p class="price">140.000–141.000đ <span class="old">150.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F130860061%2F5178235717&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="toc">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F24191239%2F19429977512&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/19429977512.webp" alt="Dầu gội gừng sả Cỏ Cây Hoa Lá chăm sóc tóc gãy rụng 500g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Dầu gội gừng sả Cỏ Cây Hoa Lá chăm sóc tóc gãy rụng 500g</h3>
+      <p class="meta">★ 4,9 (16,9k đánh giá) · Đã bán 100k+</p>
+      <p class="price">283.000–775.000đ <span class="old">320.000–775.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F24191239%2F19429977512&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="toc">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F61922582%2F1042697070&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/1042697070.webp" alt="Sữa dưỡng thể NIVEA Extra Bright dưỡng da sáng mịn 350ml"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Sữa dưỡng thể NIVEA Extra Bright dưỡng da sáng mịn 350ml</h3>
+      <p class="meta">★ 4,9 · Đã bán 200k+</p>
+      <p class="price">159.000đ </p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F61922582%2F1042697070&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article><article class="card" data-g="toc">
+      <a class="thumb" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F151397319%2F21654340474&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">
+        <img loading="lazy" src="images/21654340474.webp" alt="Kem ủ tóc Fino Premium Touch phục hồi tóc hư tổn 230g"></a>
+      <div class="body"><span class="mall">Shopee Mall</span>
+      <h3>Kem ủ tóc Fino Premium Touch phục hồi tóc hư tổn 230g</h3>
+      <p class="meta">★ 4,9 (10,8k đánh giá) · Đã bán 90k+</p>
+      <p class="price">189.000đ <span class="old">209.000đ</span></p>
+      <a class="buy" href="https://s.shopee.vn/an_redir?origin_link=https%3A%2F%2Fshopee.vn%2Fproduct%2F151397319%2F21654340474&affiliate_id=17347060335&sub_id=landingmiubeauty" target="_blank" rel="nofollow sponsored noopener">Mua ngay trên Shopee</a>
+      </div></article></div>
+</section>
+
+<section><div class="about">
+ <img src="images/14613920375.webp" alt="Son Rom&nd tại Miu Beauty" loading="lazy">
+ <div><h2>Hơn cả vẻ đẹp,<br>là <em>phong cách sống</em></h2>
+ <div class="pillar"><span>🌸</span><div><b>Chọn lọc kỹ</b><p>Chỉ lấy món từ shop vận hành tốt, bán chạy thật, đánh giá cao — món không đạt là bỏ.</p></div></div>
+ <div class="pillar"><span>💗</span><div><b>Chính hãng rõ nguồn</b><p>Ưu tiên thương hiệu chính hãng trên Shopee Mall, tránh hàng không rõ nguồn gốc.</p></div></div>
+ <div class="pillar"><span>✿</span><div><b>Giá thật, không thổi phồng</b><p>Giá, sao và lượt bán giữ đúng số hiển thị trên Shopee tại thời điểm chọn lọc.</p></div></div>
+ </div></div></section>
+
+<footer><div class="foot">
+ <div><h4>Miu Beauty</h4><p>Mỹ phẩm chính hãng chọn lọc cho chị em rạng rỡ mỗi ngày.</p></div>
+ <div><h4>Bộ sưu tập</h4><p>Serum & dưỡng sáng<br>Kem dưỡng & mặt nạ<br>Chống nắng · Son makeup Tết</p></div>
+ <div><h4>Hỗ trợ</h4><p>Hotline/Zalo: <a href="tel:0926529999">092 652 9999</a><br>Hà Nội</p></div>
+ <div><h4>Lưu ý</h4><p>Mua hàng, thanh toán và giao nhận thực hiện trên Shopee theo chính sách của shop.</p></div>
+</div><div class="copy">© Miu Beauty · Giá và khuyến mãi có thể thay đổi trên Shopee</div></footer>
+
+<script>
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+ document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+ c.classList.add('on');
+ const f=c.dataset.f;
+ document.querySelectorAll('.card').forEach(card=>{
+   card.style.display=(f==='all'||card.dataset.g===f)?'':'none';
+ });
+});
+</script></body></html>
